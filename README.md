@@ -123,3 +123,5 @@ git config --global alias.lol "log --graph --oneline --all"
 ## Usando el alias
 git lol     # Realmente has hecho "git log --graph --oneline --all"
 ```
+# Mi Repositorio
+Este es un proyecto de prueba para aprender Git.
